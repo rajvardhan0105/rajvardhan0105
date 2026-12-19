@@ -1,0 +1,114 @@
+<svg width="1200" height="310" viewBox="0 0 1200 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dashBg" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0E1325"/>
+    </linearGradient>
+    <linearGradient id="cyanViolet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="violetPink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#11192D"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Shell -->
+  <rect x="0.75" y="0.75" width="1198.5" height="308.5" rx="18" fill="url(#dashBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Header Bar -->
+  <text x="32" y="38" fill="#E2E8F0" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="0.8">DEVELOPER COMMAND DASHBOARD</text>
+  <rect x="978" y="20" width="190" height="24" rx="12" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.35"/>
+  <circle cx="994" cy="32" r="3.5" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1006" y="36" fill="#67E8F9" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="600">PROFILE SNAPSHOT · 2026</text>
+  <line x1="32" y1="54" x2="1168" y2="54" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Card 1: Core Metrics -->
+  <g transform="translate(32, 74)">
+    <rect width="364" height="206" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="22" y="30" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="0.8">01 · FOCUS TELEMETRY</text>
+
+    <!-- Focus Bars (Representing Current Focus Mix, Not Fake Stats) -->
+    <g transform="translate(22, 54)" font-family="'Segoe UI', Inter, system-ui, sans-serif">
+      <text x="0" y="0" fill="#E2E8F0" font-size="12.5" font-weight="600">Computer Vision &amp; OpenCV</text>
+      <text x="320" y="0" text-anchor="end" fill="#22D3EE" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700">PRIMARY</text>
+      <rect x="0" y="10" width="320" height="8" rx="4" fill="#1E293B"/>
+      <rect x="0" y="10" width="272" height="8" rx="4" fill="url(#cyanViolet)"/>
+
+      <text x="0" y="46" fill="#E2E8F0" font-size="12.5" font-weight="600">Deep Learning (PyTorch / TF)</text>
+      <text x="320" y="46" text-anchor="end" fill="#A78BFA" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700">CORE</text>
+      <rect x="0" y="56" width="320" height="8" rx="4" fill="#1E293B"/>
+      <rect x="0" y="56" width="246" height="8" rx="4" fill="url(#violetPink)"/>
+
+      <text x="0" y="92" fill="#E2E8F0" font-size="12.5" font-weight="600">Full-Stack Web Engineering</text>
+      <text x="320" y="92" text-anchor="end" fill="#67E8F9" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700">GROWING</text>
+      <rect x="0" y="102" width="320" height="8" rx="4" fill="#1E293B"/>
+      <rect x="0" y="102" width="198" height="8" rx="4" fill="url(#cyanViolet)"/>
+    </g>
+
+    <line x1="22" y1="176" x2="342" y2="176" stroke="#1E293B" stroke-width="1"/>
+    <text x="22" y="194" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10.5">Focus allocation · Editable in assets/dashboard.svg</text>
+  </g>
+
+  <!-- Card 2: Active Builds -->
+  <g transform="translate(418, 74)">
+    <rect width="364" height="206" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="22" y="30" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="0.8">02 · ACTIVE REPOSITORIES</text>
+
+    <!-- Repo 1: VisionAI -->
+    <g transform="translate(22, 48)">
+      <rect width="320" height="64" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.32" stroke-width="1"/>
+      <rect x="14" y="16" width="6" height="32" rx="3" fill="#22D3EE"/>
+      <text x="30" y="29" fill="#F8FAFC" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="14" font-weight="700">VisionAI</text>
+      <rect x="218" y="14" width="88" height="20" rx="10" fill="#083344" stroke="#22D3EE" stroke-opacity="0.45"/>
+      <text x="262" y="27.5" text-anchor="middle" fill="#67E8F9" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="700">IN BUILD</text>
+      <text x="30" y="49" fill="#94A3B8" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5">AI &amp; Computer Vision · Python · OpenCV</text>
+    </g>
+
+    <!-- Repo 2: My-Portfolio -->
+    <g transform="translate(22, 124)">
+      <rect width="320" height="64" rx="10" fill="#0F172A" stroke="#8B5CF6" stroke-opacity="0.38" stroke-width="1"/>
+      <rect x="14" y="16" width="6" height="32" rx="3" fill="#8B5CF6"/>
+      <text x="30" y="29" fill="#F8FAFC" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="14" font-weight="700">My-Portfolio</text>
+      <rect x="218" y="14" width="88" height="20" rx="10" fill="#2E1065" stroke="#8B5CF6" stroke-opacity="0.5"/>
+      <text x="262" y="27.5" text-anchor="middle" fill="#C4B5FD" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="700">IN BUILD</text>
+      <text x="30" y="49" fill="#94A3B8" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="11.5">Personal Developer Showcase · Full-Stack</text>
+    </g>
+  </g>
+
+  <!-- Card 3: Identity & Quick Specs -->
+  <g transform="translate(804, 74)">
+    <rect width="364" height="206" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="22" y="30" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="0.8">03 · ACCOUNT OVERVIEW</text>
+
+    <!-- 2x2 Metric Tiles (Real GitHub Facts) -->
+    <g transform="translate(22, 48)">
+      <!-- Public Repos -->
+      <rect x="0" y="0" width="152" height="62" rx="10" fill="#0F172A" stroke="#1E293B"/>
+      <text x="14" y="24" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600">PUBLIC REPOS</text>
+      <text x="14" y="48" fill="#22D3EE" font-family="'Segoe UI', Inter, sans-serif" font-size="22" font-weight="800">02</text>
+
+      <!-- Joined -->
+      <rect x="168" y="0" width="152" height="62" rx="10" fill="#0F172A" stroke="#1E293B"/>
+      <text x="182" y="24" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600">GITHUB SINCE</text>
+      <text x="182" y="48" fill="#C4B5FD" font-family="'Segoe UI', Inter, sans-serif" font-size="20" font-weight="800">Jul 2025</text>
+
+      <!-- Core Lang -->
+      <rect x="0" y="76" width="152" height="62" rx="10" fill="#0F172A" stroke="#1E293B"/>
+      <text x="14" y="100" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600">PRIMARY LANG</text>
+      <text x="14" y="124" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="19" font-weight="800">Python</text>
+
+      <!-- Community -->
+      <rect x="168" y="76" width="152" height="62" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.3"/>
+      <text x="182" y="100" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600">COMMUNITIES</text>
+      <text x="182" y="124" fill="#67E8F9" font-family="'Segoe UI', Inter, sans-serif" font-size="18" font-weight="800">GDG · GFG</text>
+    </g>
+  </g>
+</svg>
