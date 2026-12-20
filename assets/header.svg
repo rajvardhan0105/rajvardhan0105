@@ -31,18 +31,13 @@
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Background -->
     <rect width="1200" height="320" fill="url(#bg)"/>
     <rect width="1200" height="320" fill="url(#grid)"/>
     <rect width="1200" height="320" fill="url(#glowCyan)"/>
     <rect width="1200" height="320" fill="url(#glowViolet)"/>
-
-    <!-- Subtle top frame line -->
     <rect x="0" y="0" width="1200" height="2" fill="url(#accent)" fill-opacity="0.6"/>
 
-    <!-- Decorative right-side AI / neural constellation -->
     <g opacity="0.9">
-      <!-- Orbit rings -->
       <circle cx="965" cy="160" r="118" stroke="#22D3EE" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 6"/>
       <circle cx="965" cy="160" r="82" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1.2"/>
       <circle cx="965" cy="160" r="46" stroke="url(#accentVert)" stroke-opacity="0.45" stroke-width="1.5"/>
@@ -50,7 +45,6 @@
         <animateTransform attributeName="transform" type="rotate" from="0 965 160" to="360 965 160" dur="18s" repeatCount="indefinite"/>
       </circle>
 
-      <!-- Connections -->
       <g stroke="url(#accentVert)" stroke-opacity="0.35" stroke-width="1.1">
         <line x1="860" y1="95" x2="965" y2="160"/>
         <line x1="900" y1="242" x2="965" y2="160"/>
@@ -65,7 +59,6 @@
         <line x1="842" y1="170" x2="860" y2="95"/>
       </g>
 
-      <!-- Outer nodes -->
       <circle cx="860" cy="95" r="4.5" fill="#22D3EE"/>
       <circle cx="958" cy="54" r="3.5" fill="#8B5CF6"/>
       <circle cx="1065" cy="88" r="5" fill="#A855F7"/>
@@ -74,54 +67,45 @@
       <circle cx="900" cy="242" r="4.5" fill="#8B5CF6"/>
       <circle cx="842" cy="170" r="3.5" fill="#22D3EE"/>
 
-      <!-- Center RS monogram chip -->
       <rect x="927" y="122" width="76" height="76" rx="18" fill="#0B1020" stroke="url(#accentVert)" stroke-width="2"/>
       <text x="965" y="169" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="28" font-weight="800" letter-spacing="1">RS</text>
 
-      <!-- Pulse dot -->
       <circle cx="965" cy="160" r="24" fill="none" stroke="#22D3EE" stroke-opacity="0.3" stroke-width="1">
         <animate attributeName="r" values="38;64;38" dur="4s" repeatCount="indefinite"/>
         <animate attributeName="stroke-opacity" values="0.35;0;0.35" dur="4s" repeatCount="indefinite"/>
       </circle>
     </g>
 
-    <!-- Status Pill -->
     <g transform="translate(64, 52)">
-      <rect x="0" y="0" width="278" height="30" rx="15" fill="#0F172A" fill-opacity="0.88" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/>
+      <rect x="0" y="0" width="328" height="30" rx="15" fill="#0F172A" fill-opacity="0.88" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/>
       <circle cx="18" cy="15" r="4.5" fill="#22D3EE">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="32" y="19.5" fill="#BAE6FD" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" letter-spacing="0.9">ACTIVE · BUILDING VISIONAI</text>
+      <text x="32" y="19.5" fill="#BAE6FD" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">SHIPPING AI · DATA · FULL-STACK</text>
     </g>
 
-    <!-- Name -->
     <text x="64" y="148" fill="#F8FAFC" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2">Rajvardhan Singh</text>
 
-    <!-- Subtitle -->
-    <text x="64" y="190" fill="url(#accent)" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" letter-spacing="0.2">AI / Machine Learning &amp; Full-Stack Developer</text>
+    <text x="64" y="190" fill="url(#accent)" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" letter-spacing="0.2">Python, Full-Stack &amp; Applied AI/ML Developer</text>
 
-    <!-- Handle & brief line -->
-    <text x="64" y="226" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13.5">@rajvardhan0105  ·  Nagina, UP  ·  GDG &amp; GFG  ·  Computer Vision</text>
+    <text x="64" y="226" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="13.5">@rajvardhan0105  ·  B.Tech CSE (IKGPTU)  ·  NIELIT Ropar Alum  ·  GDG &amp; GFG</text>
 
-    <!-- Minimal tech tag chips -->
     <g transform="translate(64, 248)" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600">
       <rect x="0" y="0" width="84" height="28" rx="8" fill="#111C33" stroke="#22D3EE" stroke-opacity="0.35"/>
       <text x="42" y="18" text-anchor="middle" fill="#67E8F9">Python</text>
 
-      <rect x="96" y="0" width="90" height="28" rx="8" fill="#151533" stroke="#8B5CF6" stroke-opacity="0.4"/>
-      <text x="141" y="18" text-anchor="middle" fill="#C4B5FD">PyTorch</text>
+      <rect x="96" y="0" width="118" height="28" rx="8" fill="#151533" stroke="#8B5CF6" stroke-opacity="0.4"/>
+      <text x="155" y="18" text-anchor="middle" fill="#C4B5FD">React · TS</text>
 
-      <rect x="198" y="0" width="112" height="28" rx="8" fill="#151533" stroke="#6366F1" stroke-opacity="0.4"/>
-      <text x="254" y="18" text-anchor="middle" fill="#A5B4FC">TensorFlow</text>
+      <rect x="226" y="0" width="96" height="28" rx="8" fill="#151533" stroke="#6366F1" stroke-opacity="0.4"/>
+      <text x="274" y="18" text-anchor="middle" fill="#A5B4FC">OpenCV</text>
 
-      <rect x="322" y="0" width="88" height="28" rx="8" fill="#111C33" stroke="#22D3EE" stroke-opacity="0.35"/>
-      <text x="366" y="18" text-anchor="middle" fill="#67E8F9">OpenCV</text>
+      <rect x="334" y="0" width="116" height="28" rx="8" fill="#111C33" stroke="#22D3EE" stroke-opacity="0.35"/>
+      <text x="392" y="18" text-anchor="middle" fill="#67E8F9">SQL · Cloud</text>
     </g>
 
-    <!-- Bottom accent bar -->
     <rect x="0" y="314" width="1200" height="6" fill="url(#accent)"/>
   </g>
 
-  <!-- Outer border -->
   <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.5" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5"/>
 </svg>
