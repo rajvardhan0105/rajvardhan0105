@@ -21,7 +21,7 @@
 Hey, I'm **Rajvardhan Singh** — a **B.Tech CSE undergraduate at IKGPTU (2024–2028)** and former **AI & ML Python Intern at NIELIT Ropar**, focused on turning applied computer vision, data analytics, and full-stack web engineering into dependable, well-tested software.
 
 - 👁️ Built **[VisionAI](https://github.com/rajvardhan0105/VisionAI)** — assistive vision studio combining Florence-2, RapidOCR PP-OCRv4, OpenCV, spatial HUD corridors, and dual-mode voice narration
-- 🌾 Built **[AgriInsight-Analytics](https://github.com/rajvardhan0105/AgriInsight-Analytics)** — 10-page Streamlit + auto-seeding SQLite/MySQL agricultural analytics & forecasting platform (21 pytest checks, Docker)
+- 🌾 Built **[AgriInsight-Analytics](https://github.com/rajvardhan0105/AgriInsight-Analytics)** ([Live Explorer](https://rajvardhan0105.github.io/AgriInsight-Analytics/)) — 10-page Streamlit + auto-seeding SQLite/MySQL agricultural analytics & forecasting platform (21 pytest checks, Docker)
 - 🏙️ Built **[CityCare](https://github.com/rajvardhan0105/CityCare)** ([Live Demo](https://rajvardhan0105.github.io/CityCare/)) — React 18, TypeScript, Leaflet & Firebase smart-city civic issue portal with public live map & SLA triage
 - 🌐 Live Showcase: **[rajvardhan0105.github.io/My-Portfolio](https://rajvardhan0105.github.io/My-Portfolio/)** ([Repo](https://github.com/rajvardhan0105/My-Portfolio))
 - 🤝 Active community member — **GDG** (Google Developer Groups) & **GFG** (GeeksforGeeks)
@@ -47,7 +47,7 @@ Hey, I'm **Rajvardhan Singh** — a **B.Tech CSE undergraduate at IKGPTU (2024�
 | Project | Focus | Stack | Status / Links |
 | :--- | :--- | :--- | :---: |
 | **[VisionAI](https://github.com/rajvardhan0105/VisionAI)** | Assistive CV, scene captioning, OCR & spatial radar | `Python` · `Florence-2` · `RapidOCR` · `OpenCV` · `Pytest` | [![Repo](https://img.shields.io/badge/GitHub-Live-22D3EE?style=flat-square&labelColor=070B14)](https://github.com/rajvardhan0105/VisionAI) |
-| **[AgriInsight-Analytics](https://github.com/rajvardhan0105/AgriInsight-Analytics)** | 10-page crop, weather, soil NPK & mandi intelligence | `Python` · `Streamlit` · `SQLite/MySQL` · `Plotly` · `Docker` | [![21 Tests](https://img.shields.io/badge/Pytest-21%20Passed-10B981?style=flat-square&labelColor=070B14)](https://github.com/rajvardhan0105/AgriInsight-Analytics) |
+| **[AgriInsight-Analytics](https://github.com/rajvardhan0105/AgriInsight-Analytics)** | 10-page crop, weather, soil NPK & mandi intelligence | `Python` · `Streamlit` · `SQLite/MySQL` · `Plotly` · `Docker` | [![Live Explorer](https://img.shields.io/badge/GH%20Pages-Live%20Demo-10B981?style=flat-square&labelColor=070B14)](https://rajvardhan0105.github.io/AgriInsight-Analytics/) |
 | **[CityCare](https://github.com/rajvardhan0105/CityCare)** | Smart city issue reporting, live map & SLA triage | `React 18` · `TypeScript` · `Firebase` · `Leaflet` · `Vitest` | [![Live Demo](https://img.shields.io/badge/GH%20Pages-Live%20Demo-38BDF8?style=flat-square&labelColor=070B14)](https://rajvardhan0105.github.io/CityCare/) |
 | **[My-Portfolio](https://github.com/rajvardhan0105/My-Portfolio)** | Interactive glassmorphism portfolio & case studies | `HTML5` · `CSS3` · `JavaScript` · `Python Tkinter` | [![Live Site](https://img.shields.io/badge/GH%20Pages-Live%20Site-8B5CF6?style=flat-square&labelColor=070B14)](https://rajvardhan0105.github.io/My-Portfolio/) |
 
@@ -101,6 +101,7 @@ Hey, I'm **Rajvardhan Singh** — a **B.Tech CSE undergraduate at IKGPTU (2024�
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Website-0B1120?style=for-the-badge&logo=githubpages&logoColor=A855F7&labelColor=070B14)](https://rajvardhan0105.github.io/My-Portfolio/)
 [![CityCare](https://img.shields.io/badge/CityCare-Live%20Demo-0B1120?style=for-the-badge&logo=react&logoColor=22D3EE&labelColor=070B14)](https://rajvardhan0105.github.io/CityCare/)
+[![AgriInsight](https://img.shields.io/badge/AgriInsight-Live%20Explorer-0B1120?style=for-the-badge&logo=plotly&logoColor=10B981&labelColor=070B14)](https://rajvardhan0105.github.io/AgriInsight-Analytics/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rajvardhan%20Singh-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=070B14)](https://www.linkedin.com/in/rajvardhan-singh-)
 [![Email](https://img.shields.io/badge/Email-rajvardhanrajput965%40gmail.com-0B1120?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=070B14)](mailto:rajvardhanrajput965@gmail.com)
 

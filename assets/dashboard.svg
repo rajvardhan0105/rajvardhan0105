@@ -102,7 +102,7 @@
 
       <rect x="168" y="0" width="152" height="62" rx="10" fill="#0F172A" stroke="#1E293B"/>
       <text x="182" y="24" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600">LIVE PAGES</text>
-      <text x="182" y="48" fill="#C4B5FD" font-family="'Segoe UI', Inter, sans-serif" font-size="20" font-weight="800">02 Sites</text>
+      <text x="182" y="48" fill="#C4B5FD" font-family="'Segoe UI', Inter, sans-serif" font-size="20" font-weight="800">03 Sites</text>
 
       <rect x="0" y="76" width="152" height="62" rx="10" fill="#0F172A" stroke="#1E293B"/>
       <text x="14" y="100" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600">CORE STACK</text>
