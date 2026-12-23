@@ -1,0 +1,106 @@
+<svg width="1200" height="250" viewBox="0 0 1200 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes drawWave {
+      0% { stroke-dashoffset: 1400; }
+      45%, 100% { stroke-dashoffset: 0; }
+    }
+    @keyframes pulsePt {
+      0%, 100% { r: 5px; opacity: 1; }
+      50% { r: 8px; opacity: 0.45; }
+    }
+    @keyframes scanX {
+      0% { transform: translateX(-180px); }
+      100% { transform: translateX(1320px); }
+    }
+    @keyframes beacon {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.28; }
+    }
+    .wave-draw { stroke-dasharray: 1400; animation: drawWave 4.5s ease-out infinite alternate; }
+    .pt1 { animation: pulsePt 2.4s ease-in-out infinite 0s; }
+    .pt2 { animation: pulsePt 2.4s ease-in-out infinite 0.4s; }
+    .pt3 { animation: pulsePt 2.4s ease-in-out infinite 0.8s; }
+    .pt4 { animation: pulsePt 2.4s ease-in-out infinite 1.2s; }
+    .pt5 { animation: pulsePt 2.4s ease-in-out infinite 1.6s; }
+    .pt6 { animation: pulsePt 2.4s ease-in-out infinite 2.0s; }
+    .scan-x { animation: scanX 4.8s linear infinite; }
+    .live-dot { animation: beacon 1.5s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <linearGradient id="aBg" x1="0" y1="0" x2="1200" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050812"/>
+      <stop offset="100%" stop-color="#0E0B24"/>
+    </linearGradient>
+    <linearGradient id="aLine" x1="60" y1="0" x2="1140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="40%" stop-color="#6366F1"/>
+      <stop offset="75%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="aArea" x1="0" y1="70" x2="0" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#9333EA" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#050812" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="aBeam" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="aClip"><rect width="1200" height="250" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#aClip)">
+    <rect width="1200" height="250" fill="url(#aBg)"/>
+
+    <!-- Title Bar -->
+    <text x="34" y="34" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="800" letter-spacing="1.1">SHIPPING VELOCITY &amp; BUILD TIMELINE</text>
+    <circle class="live-dot" cx="1012" cy="30" r="4" fill="#10B981"/>
+    <text x="1024" y="34" fill="#6EE7B7" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">7 REPOS · 5 GH PAGES</text>
+    <line x1="34" y1="48" x2="1166" y2="48" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Horizontal guide grid -->
+    <g stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6">
+      <line x1="56" y1="84" x2="1144" y2="84"/>
+      <line x1="56" y1="126" x2="1144" y2="126"/>
+      <line x1="56" y1="168" x2="1144" y2="168"/>
+      <line x1="56" y1="208" x2="1144" y2="208"/>
+    </g>
+
+    <!-- Sweep Highlight -->
+    <rect class="scan-x" x="0" y="48" width="180" height="164" fill="url(#aBeam)"/>
+
+    <!-- Area Under Curve -->
+    <path d="M 80 184 C 170 180, 210 154, 290 150 C 370 146, 420 118, 500 116 C 580 114, 620 132, 700 112 C 780 92, 830 120, 910 98 C 990 76, 1045 86, 1120 72 L 1120 208 L 80 208 Z"
+          fill="url(#aArea)"/>
+
+    <!-- Glowing Baseline + Animated Draw Wave -->
+    <path d="M 80 184 C 170 180, 210 154, 290 150 C 370 146, 420 118, 500 116 C 580 114, 620 132, 700 112 C 780 92, 830 120, 910 98 C 990 76, 1045 86, 1120 72"
+          fill="none" stroke="url(#aLine)" stroke-opacity="0.25" stroke-width="5" stroke-linecap="round"/>
+    <path class="wave-draw" d="M 80 184 C 170 180, 210 154, 290 150 C 370 146, 420 118, 500 116 C 580 114, 620 132, 700 112 C 780 92, 830 120, 910 98 C 990 76, 1045 86, 1120 72"
+          fill="none" stroke="url(#aLine)" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Pulsing Milestone Points & Labels -->
+    <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+      <circle class="pt1" cx="80" cy="184" r="5" fill="#00F0FF"/>
+      <text x="80" y="232" fill="#94A3B8">My-Portfolio</text>
+
+      <circle class="pt2" cx="290" cy="150" r="5" fill="#38BDF8"/>
+      <text x="290" y="232" fill="#7DD3FC">EchoMusic</text>
+
+      <circle class="pt3" cx="500" cy="116" r="5" fill="#6366F1"/>
+      <text x="500" y="232" fill="#A5B4FC">CityCare</text>
+
+      <circle class="pt4" cx="700" cy="112" r="5" fill="#10B981"/>
+      <text x="700" y="232" fill="#6EE7B7">AgriInsight</text>
+
+      <circle class="pt5" cx="910" cy="98" r="5" fill="#A855F7"/>
+      <text x="910" y="232" fill="#D8B4FE">VisionAI</text>
+
+      <circle class="pt6" cx="1120" cy="72" r="5.5" fill="#EC4899"/>
+      <text x="1120" y="232" fill="#F9A8D4">ShieldX-AI</text>
+    </g>
+  </g>
+  <rect x="0.8" y="0.8" width="1198.4" height="248.4" rx="17.5" stroke="url(#aLine)" stroke-opacity="0.42" stroke-width="1.5"/>
+</svg>

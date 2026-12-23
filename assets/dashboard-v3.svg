@@ -1,0 +1,191 @@
+<svg width="1200" height="390" viewBox="0 0 1200 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes ecgFlow { from { stroke-dashoffset: 680; } to { stroke-dashoffset: 0; } }
+    @keyframes shimmerBar { 0% { transform: translateX(-180px); } 100% { transform: translateX(360px); } }
+    @keyframes spinMini { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinMiniCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @keyframes borderPulse { 0%, 100% { stroke-opacity: 0.35; } 50% { stroke-opacity: 0.85; } }
+    @keyframes busFlow { to { stroke-dashoffset: -120; } }
+    @keyframes grow1 { 0%, 100% { width: 280px; } 50% { width: 298px; } }
+    @keyframes grow2 { 0%, 100% { width: 262px; } 50% { width: 280px; } }
+    @keyframes grow3 { 0%, 100% { width: 244px; } 50% { width: 262px; } }
+    .ecg { stroke-dasharray: 220 460; animation: ecgFlow 3.4s linear infinite; }
+    .shimmer { animation: shimmerBar 2.8s ease-in-out infinite; }
+    .shimmer-2 { animation: shimmerBar 2.8s ease-in-out infinite 0.7s; }
+    .shimmer-3 { animation: shimmerBar 2.8s ease-in-out infinite 1.4s; }
+    .spin-radar { animation: spinMini 8s linear infinite; transform-origin: 312px 24px; }
+    .spin-radar-ccw { animation: spinMiniCCW 11s linear infinite; transform-origin: 312px 24px; }
+    .beacon { animation: pulseDot 1.5s ease-in-out infinite; }
+    .beacon2 { animation: pulseDot 1.5s ease-in-out infinite 0.75s; }
+    .bp1 { animation: borderPulse 3.6s ease-in-out infinite 0s; }
+    .bp2 { animation: borderPulse 3.6s ease-in-out infinite 1.2s; }
+    .bp3 { animation: borderPulse 3.6s ease-in-out infinite 2.4s; }
+    .bus { stroke-dasharray: 18 14; animation: busFlow 2s linear infinite; }
+    .bar-1 { animation: grow1 4.2s ease-in-out infinite; }
+    .bar-2 { animation: grow2 4.6s ease-in-out infinite; }
+    .bar-3 { animation: grow3 5.0s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <linearGradient id="dBg" x1="0" y1="0" x2="1200" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050812"/>
+      <stop offset="50%" stop-color="#0B1024"/>
+      <stop offset="100%" stop-color="#110B26"/>
+    </linearGradient>
+    <linearGradient id="cFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="vFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="eFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121B35" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#090F1F" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="shim" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="dClip"><rect width="1200" height="390" rx="20"/></clipPath>
+    <clipPath id="b1"><rect x="0" y="10" width="320" height="10" rx="5"/></clipPath>
+    <clipPath id="b2"><rect x="0" y="64" width="320" height="10" rx="5"/></clipPath>
+    <clipPath id="b3"><rect x="0" y="118" width="320" height="10" rx="5"/></clipPath>
+    <clipPath id="r1c"><rect width="320" height="58" rx="11"/></clipPath>
+    <clipPath id="r2c"><rect width="320" height="58" rx="11"/></clipPath>
+    <clipPath id="r3c"><rect width="320" height="58" rx="11"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#dClip)">
+    <rect width="1200" height="390" fill="url(#dBg)"/>
+
+    <text x="34" y="40" fill="#F8FAFC" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2">LIVE COMMAND DASHBOARD</text>
+
+    <path d="M 320 34 H 520 L 538 34 L 548 16 L 560 50 L 572 22 L 584 42 L 594 34 H 780 L 798 34 L 808 18 L 818 48 L 828 24 L 838 34 H 950"
+          fill="none" stroke="#1E293B" stroke-width="1.6"/>
+    <path class="ecg" d="M 320 34 H 520 L 538 34 L 548 16 L 560 50 L 572 22 L 584 42 L 594 34 H 780 L 798 34 L 808 18 L 818 48 L 828 24 L 838 34 H 950"
+          fill="none" stroke="url(#cFill)" stroke-width="2.2" stroke-linecap="round"/>
+
+    <rect x="976" y="20" width="192" height="28" rx="14" fill="#0B1328" stroke="#10B981" stroke-opacity="0.55"/>
+    <circle class="beacon" cx="994" cy="34" r="4.2" fill="#10B981"/>
+    <text x="1008" y="38.5" fill="#6EE7B7" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.8" font-weight="700" letter-spacing="0.8">TELEMETRY ACTIVE</text>
+    <line x1="32" y1="60" x2="1168" y2="60" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- CARD 1: Focus Telemetry -->
+    <g transform="translate(32, 78)">
+      <rect class="bp1" width="364" height="266" rx="16" fill="url(#cardGrad)" stroke="#00F0FF" stroke-width="1.3"/>
+      <text x="22" y="30" fill="#67E8F9" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1">01 · FOCUS TELEMETRY</text>
+
+      <g transform="translate(22, 58)" font-family="'Segoe UI', Inter, system-ui, sans-serif">
+        <text x="0" y="0" fill="#F1F5F9" font-size="13" font-weight="600">Applied AI, GenAI &amp; Vision</text>
+        <text x="320" y="0" text-anchor="end" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">PRIMARY</text>
+        <rect x="0" y="10" width="320" height="10" rx="5" fill="#1E293B"/>
+        <rect class="bar-1" x="0" y="10" width="280" height="10" rx="5" fill="url(#cFill)"/>
+        <g clip-path="url(#b1)"><rect class="shimmer" x="0" y="10" width="120" height="10" fill="url(#shim)"/></g>
+
+        <text x="0" y="54" fill="#F1F5F9" font-size="13" font-weight="600">Cybersecurity &amp; Data ML</text>
+        <text x="320" y="54" text-anchor="end" fill="#C084FC" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">CORE</text>
+        <rect x="0" y="64" width="320" height="10" rx="5" fill="#1E293B"/>
+        <rect class="bar-2" x="0" y="64" width="262" height="10" rx="5" fill="url(#vFill)"/>
+        <g clip-path="url(#b2)"><rect class="shimmer-2" x="0" y="64" width="120" height="10" fill="url(#shim)"/></g>
+
+        <text x="0" y="108" fill="#F1F5F9" font-size="13" font-weight="600">React 18 · TS · Full-Stack</text>
+        <text x="320" y="108" text-anchor="end" fill="#34D399" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">SHIPPED</text>
+        <rect x="0" y="118" width="320" height="10" rx="5" fill="#1E293B"/>
+        <rect class="bar-3" x="0" y="118" width="244" height="10" rx="5" fill="url(#eFill)"/>
+        <g clip-path="url(#b3)"><rect class="shimmer-3" x="0" y="118" width="120" height="10" fill="url(#shim)"/></g>
+      </g>
+
+      <line x1="22" y1="224" x2="342" y2="224" stroke="#1E293B" stroke-width="1"/>
+      <text x="22" y="244" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10.5">Verified with pytest, vitest &amp; Docker builds</text>
+    </g>
+
+    <!-- CARD 2: Flagship Repositories -->
+    <g transform="translate(418, 78)">
+      <rect class="bp2" width="364" height="266" rx="16" fill="url(#cardGrad)" stroke="#A855F7" stroke-width="1.3"/>
+      <text x="22" y="30" fill="#D8B4FE" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1">02 · FLAGSHIP BUILDS</text>
+
+      <!-- Repo 1: ShieldX-AI -->
+      <g transform="translate(22, 46)" clip-path="url(#r1c)">
+        <rect width="320" height="58" rx="11" fill="#0B1328" stroke="#EC4899" stroke-opacity="0.55" stroke-width="1.2"/>
+        <rect class="shimmer" x="0" y="0" width="140" height="58" fill="url(#shim)" opacity="0.14"/>
+        <rect x="12" y="12" width="5" height="34" rx="2.5" fill="#EC4899"/>
+        <text x="26" y="26" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="800">ShieldX-AI</text>
+        <text x="26" y="44" fill="#94A3B8" font-family="'Segoe UI', Inter, sans-serif" font-size="11">GenAI Phishing SOC · 98.3% ML · Pord AI</text>
+        <rect x="226" y="11" width="82" height="20" rx="10" fill="#500724" stroke="#EC4899" stroke-opacity="0.6"/>
+        <circle class="beacon" cx="238" cy="21" r="2.8" fill="#EC4899"/>
+        <text x="272" y="24.5" text-anchor="middle" fill="#F9A8D4" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700">NEW · AI</text>
+      </g>
+
+      <!-- Repo 2: VisionAI -->
+      <g transform="translate(22, 114)" clip-path="url(#r2c)">
+        <rect width="320" height="58" rx="11" fill="#0B1328" stroke="#00F0FF" stroke-opacity="0.5" stroke-width="1.2"/>
+        <rect class="shimmer-2" x="0" y="0" width="140" height="58" fill="url(#shim)" opacity="0.14"/>
+        <rect x="12" y="12" width="5" height="34" rx="2.5" fill="#00F0FF"/>
+        <text x="26" y="26" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="800">VisionAI</text>
+        <text x="26" y="44" fill="#94A3B8" font-family="'Segoe UI', Inter, sans-serif" font-size="11">Florence-2 · RapidOCR · OpenCV Radar</text>
+        <rect x="226" y="11" width="82" height="20" rx="10" fill="#083344" stroke="#00F0FF" stroke-opacity="0.55"/>
+        <circle class="beacon2" cx="238" cy="21" r="2.8" fill="#00F0FF"/>
+        <text x="272" y="24.5" text-anchor="middle" fill="#67E8F9" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700">LIVE · CV</text>
+      </g>
+
+      <!-- Repo 3: Full-Stack & Data Suite -->
+      <g transform="translate(22, 182)" clip-path="url(#r3c)">
+        <rect width="320" height="58" rx="11" fill="#0B1328" stroke="#10B981" stroke-opacity="0.5" stroke-width="1.2"/>
+        <rect class="shimmer-3" x="0" y="0" width="140" height="58" fill="url(#shim)" opacity="0.14"/>
+        <rect x="12" y="12" width="5" height="34" rx="2.5" fill="#10B981"/>
+        <text x="26" y="26" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="800">AgriInsight · CityCare · Echo</text>
+        <text x="26" y="44" fill="#94A3B8" font-family="'Segoe UI', Inter, sans-serif" font-size="11">Streamlit · React 18 · Web Audio · GH Pages</text>
+        <rect x="226" y="11" width="82" height="20" rx="10" fill="#064E3B" stroke="#10B981" stroke-opacity="0.6"/>
+        <circle class="beacon" cx="238" cy="21" r="2.8" fill="#10B981"/>
+        <text x="272" y="24.5" text-anchor="middle" fill="#6EE7B7" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700">4 LIVE</text>
+      </g>
+    </g>
+
+    <!-- CARD 3: Account Matrix -->
+    <g transform="translate(804, 78)">
+      <rect class="bp3" width="364" height="266" rx="16" fill="url(#cardGrad)" stroke="#EC4899" stroke-width="1.3"/>
+      <text x="22" y="30" fill="#F9A8D4" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1">03 · ACCOUNT MATRIX</text>
+
+      <g>
+        <circle class="spin-radar" cx="312" cy="24" r="11" stroke="#00F0FF" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="10 6" fill="none"/>
+        <circle class="spin-radar-ccw" cx="312" cy="24" r="6" stroke="#EC4899" stroke-opacity="0.85" stroke-width="1.2" stroke-dasharray="6 4" fill="none"/>
+        <circle cx="312" cy="24" r="2" fill="#00F0FF"/>
+      </g>
+
+      <g transform="translate(22, 48)">
+        <rect x="0" y="0" width="152" height="88" rx="12" fill="#0B1328" stroke="#00F0FF" stroke-opacity="0.32"/>
+        <text x="16" y="26" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">PUBLIC REPOS</text>
+        <text x="16" y="60" fill="#00F0FF" font-family="'Segoe UI', Inter, sans-serif" font-size="28" font-weight="900">07</text>
+        <text x="16" y="77" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="9.5">Active Portfolio</text>
+
+        <rect x="168" y="0" width="152" height="88" rx="12" fill="#0B1328" stroke="#A855F7" stroke-opacity="0.32"/>
+        <text x="184" y="26" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">GH PAGES LIVE</text>
+        <text x="184" y="58" fill="#C4B5FD" font-family="'Segoe UI', Inter, sans-serif" font-size="24" font-weight="900">05 Sites</text>
+        <text x="184" y="77" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="9.5">Deployed Demos</text>
+
+        <rect x="0" y="104" width="152" height="88" rx="12" fill="#0B1328" stroke="#38BDF8" stroke-opacity="0.32"/>
+        <text x="16" y="130" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">CORE STACK</text>
+        <text x="16" y="162" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="21" font-weight="900">Py · TS</text>
+        <text x="16" y="181" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="9.5">AI/ML + React 18</text>
+
+        <rect x="168" y="104" width="152" height="88" rx="12" fill="#0B1328" stroke="#10B981" stroke-opacity="0.45"/>
+        <text x="184" y="130" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">COMMUNITIES</text>
+        <text x="184" y="162" fill="#6EE7B7" font-family="'Segoe UI', Inter, sans-serif" font-size="21" font-weight="900">GDG · GFG</text>
+        <text x="184" y="181" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="9.5">NIELIT Alum</text>
+      </g>
+    </g>
+
+    <line x1="34" y1="366" x2="1166" y2="366" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+    <line class="bus" x1="34" y1="366" x2="1166" y2="366" stroke="url(#cFill)" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="388" rx="19.5" stroke="url(#cFill)" stroke-opacity="0.42" stroke-width="1.5"/>
+</svg>

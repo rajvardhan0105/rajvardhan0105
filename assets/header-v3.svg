@@ -1,0 +1,203 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes gridScroll { from { transform: translate(0, 0); } to { transform: translate(40px, 40px); } }
+    @keyframes auroraA { 0%,100%{transform:translate(0,0) scale(1);opacity:.78;} 50%{transform:translate(65px,24px) scale(1.15);opacity:1;} }
+    @keyframes auroraB { 0%,100%{transform:translate(0,0) scale(1.08);opacity:.85;} 50%{transform:translate(-55px,-22px) scale(.95);opacity:.65;} }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes scanDown { 0%{transform:translateY(-20px);opacity:0;} 15%,85%{opacity:.8;} 100%{transform:translateY(380px);opacity:0;} }
+    @keyframes dashFlow { to { stroke-dashoffset: -120; } }
+    @keyframes dashFlowFast { to { stroke-dashoffset: -200; } }
+    @keyframes railSlide { 0%{transform:translateX(-600px);} 100%{transform:translateX(600px);} }
+    @keyframes blink { 0%,49%{opacity:1;} 50%,100%{opacity:0;} }
+    @keyframes blinkSoft { 0%,100%{opacity:1;} 50%{opacity:.3;} }
+    @keyframes floatSlow { 0%,100%{transform:translateY(0px);} 50%{transform:translateY(-8px);} }
+    @keyframes floatChip { 0%,100%{transform:translateY(0px);} 50%{transform:translateY(-4px);} }
+    @keyframes particleRise { 0%{transform:translateY(20px);opacity:0;} 20%{opacity:.9;} 80%{opacity:.6;} 100%{transform:translateY(-260px);opacity:0;} }
+    .grid-move { animation: gridScroll 6s linear infinite; }
+    .orb-a { animation: auroraA 9s ease-in-out infinite; transform-origin: 220px 100px; }
+    .orb-b { animation: auroraB 11s ease-in-out infinite; transform-origin: 960px 180px; }
+    .spin-cw { animation: spinCW 22s linear infinite; transform-origin: 970px 175px; }
+    .spin-cw-fast { animation: spinCW 9s linear infinite; transform-origin: 970px 175px; }
+    .spin-ccw { animation: spinCCW 13s linear infinite; transform-origin: 970px 175px; }
+    .flow-line { stroke-dasharray: 14 10; animation: dashFlow 2.6s linear infinite; }
+    .flow-fast { stroke-dasharray: 18 18; animation: dashFlowFast 1.6s linear infinite; }
+    .scan-bar { animation: scanDown 5.5s ease-in-out infinite; }
+    .rail-move { animation: railSlide 3.4s linear infinite; }
+    .cursor { animation: blink 0.95s steps(1) infinite; }
+    .beacon { animation: blinkSoft 1.6s ease-in-out infinite; }
+    .core-float { animation: floatSlow 4.5s ease-in-out infinite; }
+    .chip-1 { animation: floatChip 3.6s ease-in-out infinite 0s; }
+    .chip-2 { animation: floatChip 3.6s ease-in-out infinite 0.35s; }
+    .chip-3 { animation: floatChip 3.6s ease-in-out infinite 0.7s; }
+    .chip-4 { animation: floatChip 3.6s ease-in-out infinite 1.05s; }
+    .chip-5 { animation: floatChip 3.6s ease-in-out infinite 1.4s; }
+    .chip-6 { animation: floatChip 3.6s ease-in-out infinite 1.75s; }
+    .p1 { animation: particleRise 6s linear infinite 0s; }
+    .p2 { animation: particleRise 7.5s linear infinite 1.2s; }
+    .p3 { animation: particleRise 5.5s linear infinite 2.4s; }
+    .p4 { animation: particleRise 8s linear infinite 3.6s; }
+    .p5 { animation: particleRise 6.5s linear infinite 4.2s; }
+  </style>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040711"/>
+      <stop offset="50%" stop-color="#090F22"/>
+      <stop offset="100%" stop-color="#110B29"/>
+    </linearGradient>
+    <radialGradient id="gCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF">
+        <animate attributeName="stop-color" values="#FFFFFF;#00F0FF;#C084FC;#F472B6;#FFFFFF" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#67E8F9">
+        <animate attributeName="stop-color" values="#67E8F9;#C084FC;#F472B6;#00F0FF;#67E8F9" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#E879F9">
+        <animate attributeName="stop-color" values="#E879F9;#00F0FF;#FFFFFF;#C084FC;#E879F9" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="roleSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF">
+        <animate attributeName="stop-color" values="#00F0FF;#A855F7;#EC4899;#00F0FF" dur="4.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#E0F2FE">
+        <animate attributeName="stop-color" values="#E0F2FE;#00F0FF;#F9A8D4;#E0F2FE" dur="4.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#EC4899">
+        <animate attributeName="stop-color" values="#EC4899;#00F0FF;#A855F7;#EC4899" dur="4.5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="cyber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="48%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="railGrad" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00F0FF"/>
+      <stop offset="55%" stop-color="#9333EA"/>
+      <stop offset="80%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.075" stroke-width="1"/>
+    </pattern>
+    <filter id="neonGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clipBanner"><rect width="1200" height="360" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clipBanner)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect class="grid-move" x="-40" y="-40" width="1280" height="440" fill="url(#grid)"/>
+    <ellipse class="orb-a" cx="220" cy="95" rx="340" ry="210" fill="url(#gCyan)"/>
+    <ellipse class="orb-b" cx="960" cy="175" rx="360" ry="240" fill="url(#gViolet)"/>
+
+    <g>
+      <circle class="p1" cx="140" cy="330" r="2.2" fill="#00F0FF"/>
+      <circle class="p2" cx="320" cy="340" r="1.8" fill="#A855F7"/>
+      <circle class="p3" cx="510" cy="335" r="2.5" fill="#EC4899"/>
+      <circle class="p4" cx="690" cy="345" r="1.9" fill="#00F0FF"/>
+      <circle class="p5" cx="830" cy="330" r="2.2" fill="#67E8F9"/>
+    </g>
+
+    <g class="scan-bar">
+      <rect x="0" y="0" width="1200" height="22" fill="url(#scanGrad)"/>
+      <line x1="0" y1="11" x2="1200" y2="11" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1"/>
+    </g>
+
+    <g fill="none" stroke-width="1.3">
+      <path class="flow-line" d="M 600 95 L 745 95 L 820 140 L 895 140" stroke="#00F0FF" stroke-opacity="0.45"/>
+      <path class="flow-fast" d="M 630 250 L 760 250 L 825 210 L 895 210" stroke="#EC4899" stroke-opacity="0.45"/>
+      <path class="flow-line" d="M 1060 95 L 1140 95 L 1175 130" stroke="#9333EA" stroke-opacity="0.4"/>
+      <path class="flow-fast" d="M 1055 255 L 1140 255 L 1175 220" stroke="#00F0FF" stroke-opacity="0.4"/>
+    </g>
+
+    <g stroke="url(#cyber)" stroke-width="2.2" fill="none" opacity="0.8">
+      <path d="M 22 46 V 22 H 46"/>
+      <path d="M 1154 22 H 1178 V 46"/>
+      <path d="M 22 314 V 338 H 46"/>
+      <path d="M 1154 338 H 1178 V 314"/>
+    </g>
+
+    <text x="64" y="34" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">SYS: ONLINE  //  IKGPTU CSE 2024–28  //  NIELIT ROPAR ALUM  //  GDG · GFG</text>
+    <text x="1136" y="34" text-anchor="end" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" letter-spacing="1">HYPERDRIVE v3.0</text>
+
+    <g transform="translate(64, 58)">
+      <rect width="368" height="32" rx="16" fill="#0B1328" fill-opacity="0.92" stroke="#00F0FF" stroke-opacity="0.5" stroke-width="1.2"/>
+      <circle class="beacon" cx="19" cy="16" r="5" fill="#10B981" filter="url(#neonGlow)"/>
+      <text x="34" y="20.5" fill="#A5F3FC" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.2" font-weight="700" letter-spacing="0.9">SHIPPING GENAI · CYBERSECURITY · FULL-STACK</text>
+    </g>
+
+    <text x="62" y="160" fill="url(#nameGrad)" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="60" font-weight="900" letter-spacing="-1.6" filter="url(#neonGlow)">Rajvardhan Singh</text>
+
+    <text x="64" y="208" fill="url(#roleSweep)" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="0.2">Python, Full-Stack &amp; Applied AI / ML Developer</text>
+    <rect class="cursor" x="570" y="187" width="3.5" height="26" rx="1.5" fill="#00F0FF"/>
+
+    <text x="64" y="246" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5">@rajvardhan0105  ·  Jalandhar | Nagina, India  ·  7 Repos  ·  5 Live Apps</text>
+
+    <g transform="translate(64, 274)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="700">
+      <g class="chip-1"><rect x="0" y="0" width="84" height="30" rx="9" fill="#0C1F38" stroke="#00F0FF" stroke-opacity="0.65"/><text x="42" y="19" text-anchor="middle" fill="#67E8F9">Python</text></g>
+      <g class="chip-2"><rect x="96" y="0" width="106" height="30" rx="9" fill="#1D1236" stroke="#A855F7" stroke-opacity="0.65"/><text x="149" y="19" text-anchor="middle" fill="#D8B4FE">React · TS</text></g>
+      <g class="chip-3"><rect x="214" y="0" width="108" height="30" rx="9" fill="#2A1030" stroke="#EC4899" stroke-opacity="0.65"/><text x="268" y="19" text-anchor="middle" fill="#F9A8D4">GenAI · ML</text></g>
+      <g class="chip-4"><rect x="334" y="0" width="88" height="30" rx="9" fill="#0C1F38" stroke="#38BDF8" stroke-opacity="0.65"/><text x="378" y="19" text-anchor="middle" fill="#7DD3FC">OpenCV</text></g>
+      <g class="chip-5"><rect x="434" y="0" width="108" height="30" rx="9" fill="#0C1A3B" stroke="#4285F4" stroke-opacity="0.75"/><text x="488" y="19" text-anchor="middle" fill="#93C5FD">SQL · Docker</text></g>
+      <g class="chip-6"><rect x="554" y="0" width="96" height="30" rx="9" fill="#0B261C" stroke="#10B981" stroke-opacity="0.75"/><text x="602" y="19" text-anchor="middle" fill="#6EE7B7">GDG · GFG</text></g>
+    </g>
+
+    <!-- Spinning 3-Ring RS Reactor Core -->
+    <g>
+      <circle cx="970" cy="175" r="44" fill="none" stroke="#00F0FF" stroke-opacity="0.6">
+        <animate attributeName="r" values="46;138" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.65;0" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="970" cy="175" r="44" fill="none" stroke="#EC4899" stroke-opacity="0.6">
+        <animate attributeName="r" values="46;138" dur="3.4s" begin="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.55;0" dur="3.4s" begin="1.7s" repeatCount="indefinite"/>
+      </circle>
+      <g class="spin-cw">
+        <circle cx="970" cy="175" r="128" stroke="#00F0FF" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="6 10"/>
+        <circle cx="970" cy="175" r="128" stroke="#00F0FF" stroke-opacity="0.75" stroke-width="2.4" stroke-dasharray="95 310 65 335" stroke-linecap="round"/>
+        <circle cx="970" cy="47" r="5" fill="#00F0FF" filter="url(#neonGlow)"/>
+        <circle cx="1098" cy="175" r="4.5" fill="#EC4899" filter="url(#neonGlow)"/>
+        <circle cx="970" cy="303" r="5" fill="#9333EA" filter="url(#neonGlow)"/>
+        <circle cx="842" cy="175" r="4.5" fill="#38BDF8" filter="url(#neonGlow)"/>
+      </g>
+      <g class="spin-ccw">
+        <circle cx="970" cy="175" r="96" stroke="#A855F7" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="14 8"/>
+        <circle cx="970" cy="175" r="96" stroke="#EC4899" stroke-opacity="0.85" stroke-width="2.6" stroke-dasharray="70 230 55 250" stroke-linecap="round"/>
+        <circle cx="902" cy="107" r="4" fill="#67E8F9" filter="url(#neonGlow)"/>
+        <circle cx="1038" cy="243" r="4" fill="#F472B6" filter="url(#neonGlow)"/>
+      </g>
+      <g class="spin-cw-fast">
+        <circle cx="970" cy="175" r="68" stroke="url(#cyber)" stroke-width="2" stroke-dasharray="42 28" stroke-linecap="round" opacity="0.85"/>
+      </g>
+      <g class="core-float">
+        <polygon points="970,121 1018,148 1018,202 970,229 922,202 922,148" fill="#090F24" stroke="url(#cyber)" stroke-width="2.8" filter="url(#neonGlow)"/>
+        <polygon points="970,130 1010,153 1010,197 970,220 930,197 930,153" fill="none" stroke="#475569" stroke-opacity="0.4" stroke-width="1"/>
+        <text x="970" y="185" text-anchor="middle" fill="url(#nameGrad)" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="30" font-weight="900" letter-spacing="1.5">RS</text>
+      </g>
+    </g>
+
+    <rect x="0" y="353" width="1200" height="7" fill="#0F172A"/>
+    <rect x="0" y="353" width="1200" height="7" fill="url(#cyber)" opacity="0.5"/>
+    <rect class="rail-move" x="300" y="353" width="600" height="7" fill="url(#railGrad)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="21" stroke="url(#cyber)" stroke-opacity="0.48" stroke-width="1.6"/>
+</svg>
