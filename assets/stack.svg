@@ -1,0 +1,64 @@
+<svg width="1200" height="196" viewBox="0 0 1200 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes floatCard { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes busFlow { to { stroke-dashoffset: -100; } }
+    @keyframes ledPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
+    @keyframes sweep { 0%{transform:translateX(-160px);opacity:0;} 30%,70%{opacity:.28;} 100%{transform:translateX(1320px);opacity:0;} }
+    .f1 { animation: floatCard 3.2s ease-in-out infinite 0s; }
+    .f2 { animation: floatCard 3.2s ease-in-out infinite 0.25s; }
+    .f3 { animation: floatCard 3.2s ease-in-out infinite 0.5s; }
+    .f4 { animation: floatCard 3.2s ease-in-out infinite 0.75s; }
+    .f5 { animation: floatCard 3.2s ease-in-out infinite 1.0s; }
+    .f6 { animation: floatCard 3.2s ease-in-out infinite 1.25s; }
+    .f7 { animation: floatCard 3.2s ease-in-out infinite 1.5s; }
+    .f8 { animation: floatCard 3.2s ease-in-out infinite 1.75s; }
+    .bus { stroke-dasharray: 14 11; animation: busFlow 1.8s linear infinite; }
+    .led { animation: ledPulse 1.8s ease-in-out infinite; }
+    .sweep-beam { animation: sweep 5.5s linear infinite; }
+  </style>
+  <defs>
+    <linearGradient id="sBg" x1="0" y1="0" x2="1200" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050812"/>
+      <stop offset="100%" stop-color="#0F0B26"/>
+    </linearGradient>
+    <linearGradient id="sBus" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="160" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="sClip"><rect width="1200" height="196" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#sClip)">
+    <rect width="1200" height="196" fill="url(#sBg)"/>
+    <text x="32" y="34" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">NEURAL STACK &amp; DEVELOPER COMMUNITIES</text>
+    <text x="1168" y="34" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5">8 ACTIVE NODES</text>
+
+    <line x1="70" y1="112" x2="1130" y2="112" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+    <line class="bus" x1="70" y1="112" x2="1130" y2="112" stroke="url(#sBus)" stroke-width="2.5" stroke-linecap="round"/>
+    <rect class="sweep-beam" x="0" y="0" width="160" height="196" fill="url(#beam)"/>
+
+    <!-- 8 Floating Cards (130px wide, 14px gap: start 31) -->
+    <g transform="translate(31, 58)"><g class="f1"><rect width="130" height="106" rx="13" fill="#0B1328" stroke="#00F0FF" stroke-opacity="0.6" stroke-width="1.3"/><circle class="led" cx="18" cy="22" r="3.5" fill="#00F0FF"/><text x="114" y="25" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.5">LANG</text><text x="65" y="64" text-anchor="middle" fill="#67E8F9" font-family="'Segoe UI', Inter, sans-serif" font-size="17" font-weight="800">Python</text><text x="65" y="88" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="9.5">Core Engine</text></g></g>
+
+    <g transform="translate(175, 58)"><g class="f2"><rect width="130" height="106" rx="13" fill="#0B1328" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.3"/><circle class="led" cx="18" cy="22" r="3.5" fill="#38BDF8"/><text x="114" y="25" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.5">WEB</text><text x="65" y="64" text-anchor="middle" fill="#7DD3FC" font-family="'Segoe UI', Inter, sans-serif" font-size="16" font-weight="800">React · TS</text><text x="65" y="88" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="9.5">UI &amp; Dashboards</text></g></g>
+
+    <g transform="translate(319, 58)"><g class="f3"><rect width="130" height="106" rx="13" fill="#0B1328" stroke="#EC4899" stroke-opacity="0.6" stroke-width="1.3"/><circle class="led" cx="18" cy="22" r="3.5" fill="#EC4899"/><text x="114" y="25" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.5">GENAI</text><text x="65" y="64" text-anchor="middle" fill="#F9A8D4" font-family="'Segoe UI', Inter, sans-serif" font-size="16" font-weight="800">LLM · Sec</text><text x="65" y="88" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="9.5">Ollama · Gemini</text></g></g>
+
+    <g transform="translate(463, 58)"><g class="f4"><rect width="130" height="106" rx="13" fill="#0B1328" stroke="#A855F7" stroke-opacity="0.6" stroke-width="1.3"/><circle class="led" cx="18" cy="22" r="3.5" fill="#A855F7"/><text x="114" y="25" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.5">VISION</text><text x="65" y="64" text-anchor="middle" fill="#D8B4FE" font-family="'Segoe UI', Inter, sans-serif" font-size="16.5" font-weight="800">OpenCV</text><text x="65" y="88" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="9.5">Florence-2 · OCR</text></g></g>
+
+    <g transform="translate(607, 58)"><g class="f5"><rect width="130" height="106" rx="13" fill="#0B1328" stroke="#F97316" stroke-opacity="0.6" stroke-width="1.3"/><circle class="led" cx="18" cy="22" r="3.5" fill="#F97316"/><text x="114" y="25" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.5">AI/ML</text><text x="65" y="64" text-anchor="middle" fill="#FDBA74" font-family="'Segoe UI', Inter, sans-serif" font-size="15.5" font-weight="800">Scikit · DL</text><text x="65" y="88" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="9.5">PyTorch · TF</text></g></g>
+
+    <g transform="translate(751, 58)"><g class="f6"><rect width="130" height="106" rx="13" fill="#0B1328" stroke="#EF4444" stroke-opacity="0.6" stroke-width="1.3"/><circle class="led" cx="18" cy="22" r="3.5" fill="#EF4444"/><text x="114" y="25" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.5">API/DATA</text><text x="65" y="64" text-anchor="middle" fill="#FCA5A5" font-family="'Segoe UI', Inter, sans-serif" font-size="15.5" font-weight="800">FastAPI · St</text><text x="65" y="88" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="9.5">SQL · Firebase</text></g></g>
+
+    <g transform="translate(895, 58)"><g class="f7"><rect width="130" height="106" rx="13" fill="#0B1328" stroke="#2496ED" stroke-opacity="0.65" stroke-width="1.3"/><circle class="led" cx="18" cy="22" r="3.5" fill="#2496ED"/><text x="114" y="25" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.5">DEVOPS</text><text x="65" y="64" text-anchor="middle" fill="#93C5FD" font-family="'Segoe UI', Inter, sans-serif" font-size="16" font-weight="800">Docker · QA</text><text x="65" y="88" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="9.5">Pytest · Vitest</text></g></g>
+
+    <g transform="translate(1039, 58)"><g class="f8"><rect width="130" height="106" rx="13" fill="#0B1328" stroke="#10B981" stroke-opacity="0.7" stroke-width="1.3"/><circle class="led" cx="18" cy="22" r="3.5" fill="#10B981"/><text x="114" y="25" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.5">COMM</text><text x="65" y="64" text-anchor="middle" fill="#6EE7B7" font-family="'Segoe UI', Inter, sans-serif" font-size="16.5" font-weight="800">GDG · GFG</text><text x="65" y="88" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="9.5">Active Member</text></g></g>
+  </g>
+  <rect x="0.8" y="0.8" width="1198.4" height="194.4" rx="17.5" stroke="url(#sBus)" stroke-opacity="0.4" stroke-width="1.5"/>
+</svg>

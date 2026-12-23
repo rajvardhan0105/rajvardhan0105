@@ -1,13 +1,56 @@
-<svg width="1200" height="8" viewBox="0 0 1200 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="28" viewBox="0 0 1200 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes raceRight {
+      0% { transform: translateX(-260px); opacity: 0; }
+      15%, 85% { opacity: 1; }
+      100% { transform: translateX(1200px); opacity: 0; }
+    }
+    @keyframes raceLeft {
+      0% { transform: translateX(1200px); opacity: 0; }
+      15%, 85% { opacity: 1; }
+      100% { transform: translateX(-260px); opacity: 0; }
+    }
+    @keyframes spinCore {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes pulseDiamond {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+    .pulse-r { animation: raceRight 3.2s linear infinite; }
+    .pulse-l { animation: raceLeft 3.2s linear infinite 1.6s; }
+    .center-spin { animation: spinCore 8s linear infinite; transform-origin: 600px 14px; }
+    .diamond { animation: pulseDiamond 1.8s ease-in-out infinite; }
+  </style>
   <defs>
-    <linearGradient id="divGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#22D3EE" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.9"/>
-      <stop offset="75%" stop-color="#22D3EE" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    <linearGradient id="rail" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00F0FF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#9333EA" stop-opacity="0.8"/>
+      <stop offset="75%" stop-color="#EC4899" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="photonR" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <linearGradient id="photonL" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="dClip"><rect x="0" y="0" width="1200" height="28"/></clipPath>
   </defs>
-  <rect x="0" y="3" width="1200" height="2" rx="1" fill="url(#divGrad)"/>
-  <circle cx="600" cy="4" r="3.5" fill="#A855F7"/>
+
+  <g clip-path="url(#dClip)">
+    <rect x="0" y="13" width="1200" height="2" rx="1" fill="url(#rail)"/>
+    <rect class="pulse-r" x="0" y="12.5" width="220" height="3" rx="1.5" fill="url(#photonR)"/>
+    <rect class="pulse-l" x="0" y="12.5" width="220" height="3" rx="1.5" fill="url(#photonL)"/>
+
+    <!-- Center rotating prism core -->
+    <g class="center-spin">
+      <rect x="592" y="6" width="16" height="16" rx="2" fill="#070B16" stroke="#00F0FF" stroke-width="1.5"/>
+    </g>
+    <circle class="diamond" cx="600" cy="14" r="3.5" fill="#EC4899"/>
+  </g>
 </svg>

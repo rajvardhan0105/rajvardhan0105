@@ -1,150 +1,76 @@
 <svg width="1024" height="1024" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes scanY {
+      0% { transform: translateY(115px); opacity: 0; }
+      15%, 85% { opacity: 0.65; }
+      100% { transform: translateY(395px); opacity: 0; }
+    }
+    @keyframes pulseCore { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.45; } }
+    .cw { animation: spinCW 8s linear infinite; transform-origin: 256px 256px; }
+    .ccw { animation: spinCCW 11s linear infinite; transform-origin: 256px 256px; }
+    .hex-spin { animation: spinCW 20s linear infinite; transform-origin: 256px 256px; }
+    .scanner { animation: scanY 3.6s ease-in-out infinite; }
+    .tick { animation: pulseCore 2s ease-in-out infinite; }
+  </style>
   <defs>
-    <!-- Canvas & glows -->
-    <radialGradient id="bgRadial" cx="50%" cy="46%" r="62%">
-      <stop offset="0%" stop-color="#131C36"/>
-      <stop offset="55%" stop-color="#0A1020"/>
-      <stop offset="100%" stop-color="#050811"/>
+    <radialGradient id="bg" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#131936"/>
+      <stop offset="58%" stop-color="#080D1F"/>
+      <stop offset="100%" stop-color="#04060F"/>
     </radialGradient>
-    <radialGradient id="cyanBloom" cx="34%" cy="34%" r="48%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="violetBloom" cx="68%" cy="68%" r="50%">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- Monogram gradients -->
-    <linearGradient id="rsGrad" x1="120" y1="130" x2="392" y2="382" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22D3EE"/>
-      <stop offset="50%" stop-color="#6366F1"/>
-      <stop offset="100%" stop-color="#A855F7"/>
+    <linearGradient id="rs" x1="140" y1="170" x2="380" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="48%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#EC4899"/>
     </linearGradient>
-    <linearGradient id="rGrad" x1="125" y1="145" x2="265" y2="368" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#67E8F9"/>
-      <stop offset="58%" stop-color="#22D3EE"/>
-      <stop offset="100%" stop-color="#6366F1"/>
+    <linearGradient id="rim" x1="80" y1="80" x2="432" y2="432" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#EC4899"/>
     </linearGradient>
-    <linearGradient id="sGrad" x1="255" y1="145" x2="390" y2="368" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#60A5FA"/>
-      <stop offset="45%" stop-color="#8B5CF6"/>
-      <stop offset="100%" stop-color="#C084FC"/>
-    </linearGradient>
-    <linearGradient id="ringGrad" x1="80" y1="80" x2="432" y2="432" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.85"/>
-    </linearGradient>
-    <linearGradient id="hexStroke" x1="120" y1="100" x2="392" y2="412" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#334155" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.9"/>
-    </linearGradient>
-    <linearGradient id="plateFill" x1="256" y1="78" x2="256" y2="434" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#111A30" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#070B16" stop-opacity="0.96"/>
-    </linearGradient>
-
-    <!-- Subtle grid -->
-    <pattern id="microGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="0.8"/>
-    </pattern>
-
-    <!-- Soft neon glow filter -->
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <filter id="g"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="octClip"><polygon points="320,101 411,192 411,320 320,411 192,411 101,320 101,192 192,101"/></clipPath>
   </defs>
-
-  <!-- Deep Midnight Cyber Backdrop -->
-  <rect width="512" height="512" fill="url(#bgRadial)"/>
-  <rect width="512" height="512" fill="url(#microGrid)"/>
-  <rect width="512" height="512" fill="url(#cyanBloom)"/>
-  <rect width="512" height="512" fill="url(#violetBloom)"/>
-
-  <!-- Precision circular crop-safe orbit rings -->
-  <circle cx="256" cy="256" r="218" stroke="#1E293B" stroke-width="1.2" stroke-opacity="0.7"/>
-  <circle cx="256" cy="256" r="198" stroke="url(#ringGrad)" stroke-width="2" stroke-dasharray="180 130 60 120" stroke-linecap="round"/>
-
-  <!-- Subtle diagonal reticle hairlines -->
-  <g stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1">
-    <line x1="256" y1="30" x2="256" y2="62"/>
-    <line x1="256" y1="450" x2="256" y2="482"/>
-    <line x1="30" y1="256" x2="62" y2="256"/>
-    <line x1="450" y1="256" x2="482" y2="256"/>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- Sonar ring -->
+  <circle cx="256" cy="256" r="160" stroke="#00F0FF" fill="none" stroke-width="2">
+    <animate attributeName="r" values="160;246" dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.65;0" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Outer CW rotating arcs -->
+  <g class="cw" filter="url(#g)">
+    <circle cx="256" cy="256" r="205" stroke="#00F0FF" stroke-width="4" stroke-dasharray="150 280 90 320 70 380" stroke-linecap="round" fill="none"/>
+    <circle cx="461" cy="256" r="6" fill="#00F0FF"/>
+    <circle cx="153" cy="78" r="6" fill="#EC4899"/>
+    <circle cx="153" cy="434" r="6" fill="#9333EA"/>
   </g>
-
-  <!-- Outer Chamfered Octagon Emblem Plate -->
-  <path d="M180 86 H332 L416 170 V342 L332 426 H180 L96 342 V170 Z"
-        fill="url(#plateFill)"
-        stroke="url(#hexStroke)"
-        stroke-width="3.2"
-        stroke-linejoin="round"/>
-
-  <!-- Inner hairline bezel -->
-  <path d="M188 102 H324 L400 178 V334 L324 410 H188 L112 334 V178 Z"
-        fill="none"
-        stroke="#475569"
-        stroke-opacity="0.32"
-        stroke-width="1.2"/>
-
-  <!-- Ambient underglow behind RS (matches exact letterform geometry) -->
-  <g filter="url(#glow)" opacity="0.34">
-    <g transform="translate(-14, 0)">
-      <path d="M148 164 H232 C262 164 277 183 277 212 C277 236 264 253 243 260 L275 348 H236 L207 266 H184 V348 H148 V164 Z M184 196 V236 H225 C237 236 243 229 243 216 C243 203 237 196 225 196 H184 Z"
-            fill="url(#rGrad)"/>
-    </g>
-    <g transform="translate(14, 0)">
-      <path d="M366 196 H312 C298 196 291 203 291 215 C291 226 298 232 312 235 L337 240 C364 245 378 263 378 295 C378 330 356 348 318 348 H258 L268 316 H318 C335 316 343 308 343 293 C343 278 335 271 318 268 L293 263 C269 258 256 242 256 214 C256 182 277 164 313 164 H376 L366 196 Z"
-            fill="url(#sGrad)"/>
+  <!-- Inner CCW dashed ring -->
+  <g class="ccw">
+    <circle cx="256" cy="256" r="186" stroke="url(#rim)" stroke-width="2.4" stroke-dasharray="28 18" stroke-linecap="round" fill="none"/>
+  </g>
+  <!-- Octagon Shield -->
+  <polygon points="320,101 411,192 411,320 320,411 192,411 101,320 101,192 192,101" fill="#090D1C" stroke="url(#rim)" stroke-width="3.6" stroke-linejoin="round"/>
+  <polygon points="314,115 397,198 397,314 314,397 198,397 115,314 115,198 198,115" fill="none" stroke="#475569" stroke-opacity="0.4" stroke-width="1.2"/>
+  <g clip-path="url(#octClip)">
+    <rect class="scanner" x="96" y="0" width="320" height="3" fill="#00F0FF"/>
+    <g class="hex-spin">
+      <polygon points="256,138 358,197 358,315 256,374 154,315 154,197" fill="none" stroke="#9333EA" stroke-opacity="0.28" stroke-width="1.4"/>
     </g>
   </g>
-
-  <!-- Crisp Precision Geometric "R" -->
-  <g transform="translate(-14, 0)">
-    <path d="M148 164 H232 C262 164 277 183 277 212 C277 236 264 253 243 260 L275 348 H236 L207 266 H184 V348 H148 V164 Z M184 196 V236 H225 C237 236 243 229 243 216 C243 203 237 196 225 196 H184 Z"
-          fill="url(#rGrad)"/>
-    <!-- Subtle diagonal sheen on R -->
-    <polygon points="148,164 184,164 184,196 148,228" fill="#E0F2FE" fill-opacity="0.16"/>
+  <!-- Centered Geometric RS Monogram -->
+  <g filter="url(#g)">
+    <path d="M155,183 H230 L248,192 L258,211 V231 L250,248 L233,259 L259,329 H226 L203,264 H184 V329 H155 Z M184,209 V237 H220 L229,231 V216 L220,209 Z" fill="url(#rs)"/>
+    <path d="M357,211 L350,183 H290 L270,195 L264,214 V233 L272,250 L292,259 L323,265 L331,275 V289 L323,301 H272 L262,329 H331 L353,315 L361,293 V272 L351,251 L331,240 L300,234 L293,226 V216 L301,209 H351 Z" fill="url(#rs)"/>
   </g>
-
-  <!-- Clean laser slash separator between R and S -->
-  <line x1="274" y1="168" x2="250" y2="344" stroke="url(#rsGrad)" stroke-width="2.2" stroke-opacity="0.55" stroke-linecap="round"/>
-
-  <!-- Crisp Precision Geometric "S" -->
-  <g transform="translate(14, 0)">
-    <path d="M366 196 H312 C298 196 291 203 291 215 C291 226 298 232 312 235 L337 240 C364 245 378 263 378 295 C378 330 356 348 318 348 H258 L268 316 H318 C335 316 343 308 343 293 C343 278 335 271 318 268 L293 263 C269 258 256 242 256 214 C256 182 277 164 313 164 H376 L366 196 Z"
-          fill="url(#sGrad)"/>
-    <!-- Crisp highlight sheen on top arm of S -->
-    <polygon points="313,164 376,164 371,180 300,180" fill="#F3E8FF" fill-opacity="0.16"/>
-  </g>
-
-  <!-- Minimal AI / Vision Neural Nodes on Outer Corners -->
-  <g filter="url(#softGlow)">
-    <circle cx="180" cy="86" r="5" fill="#22D3EE"/>
-    <circle cx="416" cy="170" r="4.5" fill="#38BDF8"/>
-    <circle cx="332" cy="426" r="5" fill="#A855F7"/>
-    <circle cx="96" cy="342" r="4.5" fill="#8B5CF6"/>
-  </g>
-  <circle cx="180" cy="86" r="2" fill="#ECFEFF"/>
-  <circle cx="332" cy="426" r="2" fill="#FAF5FF"/>
-
-  <!-- Subtle bottom status ticks -->
-  <g transform="translate(226, 384)">
-    <rect x="0" y="0" width="24" height="4" rx="2" fill="#22D3EE"/>
-    <rect x="30" y="0" width="12" height="4" rx="2" fill="#6366F1"/>
-    <rect x="48" y="0" width="12" height="4" rx="2" fill="#A855F7"/>
+  <line x1="268" y1="176" x2="252" y2="336" stroke="#00F0FF" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Bottom LED status bar -->
+  <g class="tick" transform="translate(210, 368)">
+    <rect x="0" y="0" width="14" height="4" rx="2" fill="#00F0FF"/>
+    <rect x="20" y="0" width="14" height="4" rx="2" fill="#6366F1"/>
+    <rect x="40" y="0" width="18" height="4" rx="2" fill="#9333EA"/>
+    <rect x="64" y="0" width="14" height="4" rx="2" fill="#C084FC"/>
+    <rect x="84" y="0" width="14" height="4" rx="2" fill="#EC4899"/>
   </g>
 </svg>

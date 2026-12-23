@@ -1,0 +1,259 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+    @keyframes heliFlight {
+      0%, 100% { transform: translate(0px, 0px) rotate(-1.5deg); }
+      25% { transform: translate(16px, -10px) rotate(1deg); }
+      50% { transform: translate(32px, -3px) rotate(2deg); }
+      75% { transform: translate(14px, 7px) rotate(-1deg); }
+    }
+    @keyframes rotorSpin {
+      0% { transform: scaleX(1); }
+      50% { transform: scaleX(0.08); }
+      100% { transform: scaleX(1); }
+    }
+    @keyframes tailSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes beamSweep {
+      0%, 100% { transform: skewX(-10deg); opacity: 0.26; }
+      50% { transform: skewX(12deg); opacity: 0.44; }
+    }
+    @keyframes winPulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes cloudDrift {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(26px); }
+    }
+    @keyframes nodePing {
+      0%, 100% { r: 5px; opacity: 1; }
+      50% { r: 8px; opacity: 0.45; }
+    }
+    @keyframes trackFlow {
+      to { stroke-dashoffset: -80; }
+    }
+    .st1 { animation: twinkle 2.8s ease-in-out infinite 0s; }
+    .st2 { animation: twinkle 3.4s ease-in-out infinite 0.7s; }
+    .st3 { animation: twinkle 2.4s ease-in-out infinite 1.4s; }
+    .st4 { animation: twinkle 3.8s ease-in-out infinite 2.1s; }
+    .heli { animation: heliFlight 6.5s ease-in-out infinite; transform-origin: 600px 128px; }
+    .rotor-blade { animation: rotorSpin 0.22s linear infinite; transform-origin: 600px 79px; }
+    .tail-blade { animation: tailSpin 0.28s linear infinite; transform-origin: 486px 126px; }
+    .beam { animation: beamSweep 5s ease-in-out infinite; transform-origin: 615px 158px; }
+    .wp1 { animation: winPulse 3s ease-in-out infinite 0s; }
+    .wp2 { animation: winPulse 3.6s ease-in-out infinite 0.9s; }
+    .wp3 { animation: winPulse 2.8s ease-in-out infinite 1.8s; }
+    .cloud { animation: cloudDrift 10s ease-in-out infinite; }
+    .track-dash { stroke-dasharray: 12 8; animation: trackFlow 1.8s linear infinite; }
+  </style>
+
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040712"/>
+      <stop offset="55%" stop-color="#0B0F28"/>
+      <stop offset="100%" stop-color="#170B2E"/>
+    </linearGradient>
+    <radialGradient id="skyAurora" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#9333EA" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#040712" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cyberLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="bldgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16213E"/>
+      <stop offset="100%" stop-color="#080D1B"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="jClip"><rect width="1200" height="340" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#jClip)">
+    <!-- Night Sky -->
+    <rect width="1200" height="340" fill="url(#skyBg)"/>
+    <rect width="1200" height="340" fill="url(#skyAurora)"/>
+
+    <!-- Header label -->
+    <text x="32" y="34" fill="#E2E8F0" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="800" letter-spacing="1">CYBER SKYLINE · GITHUB BUILD JOURNEY</text>
+    <text x="32" y="52" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5">FROM FIRST REPO (MY-PORTFOLIO) TO 7 REPOS &amp; 5 LIVE WEB APPS</text>
+
+    <!-- Crescent Moon with Halo -->
+    <circle cx="965" cy="58" r="24" fill="#00F0FF" fill-opacity="0.09"/>
+    <path d="M 970 43 A 14 14 0 1 0 982 67 A 11.5 11.5 0 1 1 970 43 Z" fill="#E0F2FE" filter="url(#glow)"/>
+
+    <!-- Twinkling Starfield -->
+    <g>
+      <circle class="st1" cx="110" cy="82" r="1.6" fill="#67E8F9"/>
+      <circle class="st2" cx="245" cy="64" r="2" fill="#FFFFFF"/>
+      <circle class="st3" cx="370" cy="96" r="1.4" fill="#C084FC"/>
+      <circle class="st4" cx="490" cy="52" r="1.8" fill="#00F0FF"/>
+      <circle class="st2" cx="740" cy="68" r="1.8" fill="#F472B6"/>
+      <circle class="st1" cx="855" cy="90" r="1.5" fill="#FFFFFF"/>
+      <circle class="st3" cx="1065" cy="72" r="2" fill="#00F0FF"/>
+      <circle class="st4" cx="1140" cy="108" r="1.6" fill="#A855F7"/>
+      <circle class="st1" cx="170" cy="135" r="1.3" fill="#EC4899"/>
+      <circle class="st3" cx="920" cy="126" r="1.4" fill="#67E8F9"/>
+    </g>
+
+    <!-- Drifting Stylized Cyber Clouds -->
+    <g class="cloud" opacity="0.28">
+      <path d="M 120 198 Q 140 165 182 172 Q 212 145 256 168 Q 290 165 304 198 Z" fill="#1E293B"/>
+      <path d="M 860 195 Q 892 155 940 168 Q 975 138 1020 166 Q 1055 168 1072 195 Z" fill="#1E293B"/>
+    </g>
+
+    <!-- Futuristic Cyber City Skyline Silhouette -->
+    <g fill="url(#bldgGrad)" stroke="#1E293B" stroke-width="1">
+      <rect x="65" y="182" width="44" height="72" rx="2"/>
+      <rect x="116" y="146" width="52" height="108" rx="2"/>
+      <rect x="176" y="168" width="42" height="86" rx="2"/>
+      <rect x="226" y="128" width="58" height="126" rx="2"/>
+      <rect x="292" y="176" width="44" height="78" rx="2"/>
+      <rect x="344" y="154" width="54" height="100" rx="2"/>
+      <rect x="406" y="186" width="46" height="68" rx="2"/>
+
+      <!-- Center low skyline under helicopter -->
+      <rect x="470" y="196" width="42" height="58" rx="2"/>
+      <rect x="520" y="172" width="48" height="82" rx="2"/>
+      <rect x="576" y="188" width="56" height="66" rx="2"/>
+      <rect x="640" y="166" width="48" height="88" rx="2"/>
+      <rect x="696" y="192" width="44" height="62" rx="2"/>
+
+      <!-- Right skyline -->
+      <rect x="760" y="152" width="56" height="102" rx="2"/>
+      <rect x="824" y="124" width="60" height="130" rx="2"/>
+      <rect x="892" y="168" width="46" height="86" rx="2"/>
+      <rect x="946" y="142" width="54" height="112" rx="2"/>
+      <rect x="1008" y="176" width="48" height="78" rx="2"/>
+      <rect x="1064" y="156" width="58" height="98" rx="2"/>
+    </g>
+
+    <!-- Skyline Antenna Spires -->
+    <g stroke="#334155" stroke-width="1.5">
+      <line x1="255" y1="106" x2="255" y2="128"/>
+      <line x1="854" y1="98" x2="854" y2="124"/>
+      <line x1="973" y1="120" x2="973" y2="142"/>
+    </g>
+    <circle class="st1" cx="255" cy="106" r="2.5" fill="#EC4899"/>
+    <circle class="st2" cx="854" cy="98" r="2.8" fill="#00F0FF"/>
+    <circle class="st3" cx="973" cy="120" r="2.2" fill="#A855F7"/>
+
+    <!-- Lit Cyber Skyscraper Windows -->
+    <g>
+      <rect class="wp1" x="128" y="160" width="8" height="5" fill="#00F0FF"/>
+      <rect class="wp2" x="146" y="172" width="8" height="5" fill="#A855F7"/>
+      <rect class="wp3" x="128" y="186" width="8" height="5" fill="#00F0FF"/>
+      <rect class="wp2" x="238" y="144" width="10" height="6" fill="#00F0FF"/>
+      <rect class="wp1" x="260" y="158" width="10" height="6" fill="#EC4899"/>
+      <rect class="wp3" x="238" y="174" width="10" height="6" fill="#38BDF8"/>
+      <rect class="wp1" x="358" y="168" width="9" height="5" fill="#A855F7"/>
+      <rect class="wp2" x="532" y="186" width="8" height="5" fill="#00F0FF"/>
+      <rect class="wp3" x="652" y="180" width="9" height="5" fill="#EC4899"/>
+      <rect class="wp1" x="774" y="166" width="9" height="5" fill="#00F0FF"/>
+      <rect class="wp2" x="838" y="142" width="10" height="6" fill="#00F0FF"/>
+      <rect class="wp3" x="860" y="158" width="10" height="6" fill="#EC4899"/>
+      <rect class="wp1" x="838" y="176" width="10" height="6" fill="#A855F7"/>
+      <rect class="wp2" x="960" y="158" width="9" height="5" fill="#67E8F9"/>
+      <rect class="wp3" x="1080" y="172" width="10" height="5" fill="#EC4899"/>
+    </g>
+
+    <!-- ANIMATED CYBER OCTOCAT / BOT HELICOPTER (Redesign of GitHub's skyline chopper!) -->
+    <g class="heli">
+      <!-- Sweeping cyan searchlight beam -->
+      <polygon class="beam" points="615,156 565,254 675,254" fill="url(#beamGrad)"/>
+
+      <!-- Helicopter tail boom & spinning tail rotor -->
+      <path d="M 564 128 L 492 124 L 486 112 L 496 112 L 502 121 L 564 122 Z" fill="#1E293B" stroke="#00F0FF" stroke-opacity="0.65" stroke-width="1.2"/>
+      <circle cx="486" cy="126" r="14" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1" fill="none"/>
+      <g class="tail-blade">
+        <line x1="486" y1="113" x2="486" y2="139" stroke="#00F0FF" stroke-width="2" stroke-linecap="round"/>
+        <line x1="473" y1="126" x2="499" y2="126" stroke="#EC4899" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <!-- Landing skids -->
+      <path d="M 580 156 L 574 166 M 622 156 L 626 166 M 562 166 L 642 166" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round"/>
+
+      <!-- Glowing glass bubble canopy -->
+      <ellipse cx="602" cy="126" rx="42" ry="34" fill="#091229" fill-opacity="0.88" stroke="url(#cyberLine)" stroke-width="2.4"/>
+      <path d="M 572 110 A 30 22 0 0 1 612 99" stroke="#E0F2FE" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+      <!-- Cyber Cat / AI Bot Pilot inside glass bubble -->
+      <g>
+        <!-- Cat-ear helmet silhouette -->
+        <path d="M 584 122 L 587 109 L 596 116 H 608 L 617 109 L 620 122 C 623 128 621 139 612 142 H 592 C 583 139 581 128 584 122 Z"
+              fill="#0B1938" stroke="#00F0FF" stroke-width="1.8" stroke-linejoin="round"/>
+        <!-- Glowing cyber visor eyes -->
+        <circle cx="595" cy="127" r="2.6" fill="#00F0FF" filter="url(#glow)"/>
+        <circle cx="609" cy="127" r="2.6" fill="#00F0FF" filter="url(#glow)"/>
+        <!-- Rosy neon cheeks -->
+        <circle cx="590" cy="133" r="2" fill="#EC4899"/>
+        <circle cx="614" cy="133" r="2" fill="#EC4899"/>
+        <!-- Tiny "RS" badge on console -->
+        <text x="602" y="151" text-anchor="middle" fill="#67E8F9" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="800">RS-01</text>
+      </g>
+
+      <!-- Rotor mast + spinning holographic rotor disc -->
+      <line x1="600" y1="92" x2="600" y2="79" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="600" cy="79" r="3.5" fill="#00F0FF"/>
+      <ellipse cx="600" cy="79" rx="145" ry="16" stroke="#00F0FF" stroke-opacity="0.28" stroke-width="1.6" fill="#00F0FF" fill-opacity="0.04"/>
+      <g class="rotor-blade">
+        <line x1="455" y1="79" x2="745" y2="79" stroke="url(#cyberLine)" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Ground Horizon & Animated Timeline Rail -->
+    <rect x="0" y="254" width="1200" height="86" fill="#050812"/>
+    <line x1="36" y1="254" x2="1164" y2="254" stroke="#1E293B" stroke-width="2"/>
+    <line class="track-dash" x1="120" y1="254" x2="1080" y2="254" stroke="url(#cyberLine)" stroke-width="2.5"/>
+
+    <!-- 4 Milestone Nodes along the Skyline Base -->
+    <!-- M1: Account Created -->
+    <g transform="translate(150, 254)">
+      <circle cx="0" cy="0" r="6" fill="#00F0FF" filter="url(#glow)"/>
+      <text x="0" y="24" text-anchor="middle" fill="#67E8F9" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700">JUL 2025</text>
+      <text x="0" y="42" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700">GitHub Launch</text>
+      <text x="0" y="59" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', Inter, sans-serif" font-size="11">@rajvardhan0105</text>
+    </g>
+
+    <!-- M2: First Repository -->
+    <g transform="translate(450, 254)">
+      <circle cx="0" cy="0" r="6" fill="#38BDF8" filter="url(#glow)"/>
+      <text x="0" y="24" text-anchor="middle" fill="#7DD3FC" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700">FIRST REPOSITORY</text>
+      <text x="0" y="42" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700">My-Portfolio</text>
+      <text x="0" y="59" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', Inter, sans-serif" font-size="11">Public Showcase Live</text>
+    </g>
+
+    <!-- M3: Multi-Domain Expansion -->
+    <g transform="translate(750, 254)">
+      <circle cx="0" cy="0" r="6" fill="#A855F7" filter="url(#glow)"/>
+      <text x="0" y="24" text-anchor="middle" fill="#D8B4FE" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700">5 LIVE APPS</text>
+      <text x="0" y="42" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700">VisionAI · CityCare</text>
+      <text x="0" y="59" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', Inter, sans-serif" font-size="11">AgriInsight · EchoMusic</text>
+    </g>
+
+    <!-- M4: Latest Flagship -->
+    <g transform="translate(1050, 254)">
+      <circle cx="0" cy="0" r="6.5" fill="#EC4899" filter="url(#glow)"/>
+      <text x="0" y="24" text-anchor="middle" fill="#F9A8D4" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700">DEC 2026 · LATEST</text>
+      <text x="0" y="42" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', Inter, sans-serif" font-size="13" font-weight="700">ShieldX-AI</text>
+      <text x="0" y="59" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', Inter, sans-serif" font-size="11">GenAI Security SOC</text>
+    </g>
+  </g>
+
+  <rect x="0.8" y="0.8" width="1198.4" height="338.4" rx="19.5" stroke="url(#cyberLine)" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>

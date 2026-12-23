@@ -1,0 +1,74 @@
+<svg width="1200" height="248" viewBox="0 0 1200 248" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes blinkCur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes activeBar {
+      0%, 100% { transform: translateY(0px); }
+      20% { transform: translateY(34px); }
+      40% { transform: translateY(68px); }
+      60% { transform: translateY(102px); }
+      80% { transform: translateY(136px); }
+    }
+    @keyframes scanTerm { 0%{transform:translateY(40px);opacity:0;} 15%,85%{opacity:.45;} 100%{transform:translateY(242px);opacity:0;} }
+    @keyframes shimmerSweep { 0%{transform:translateX(-240px);} 100%{transform:translateX(1320px);} }
+    .dot-live { animation: pulseDot 1.4s ease-in-out infinite; }
+    .cur { animation: blinkCur 0.85s steps(1) infinite; }
+    .active-row { animation: activeBar 10s steps(1) infinite; }
+    .scan { animation: scanTerm 4.8s linear infinite; }
+    .shim { animation: shimmerSweep 5.5s linear infinite; }
+  </style>
+  <defs>
+    <linearGradient id="tBg" x1="0" y1="0" x2="1200" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050812"/>
+      <stop offset="100%" stop-color="#0D1025"/>
+    </linearGradient>
+    <linearGradient id="tBorder" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#9333EA" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="rowGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#9333EA" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shimG" x1="0" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="tClip"><rect width="1200" height="248" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#tClip)">
+    <rect width="1200" height="248" fill="url(#tBg)"/>
+    <rect width="1200" height="40" fill="#0B1122"/>
+    <line x1="0" y1="40" x2="1200" y2="40" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="24" cy="20" r="6" fill="#EF4444"/>
+    <circle cx="46" cy="20" r="6" fill="#F59E0B"/>
+    <circle cx="68" cy="20" r="6" fill="#10B981"/>
+    <text x="600" y="25" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="600">rajvardhan@shieldx: ~/profile — zsh</text>
+    <circle class="dot-live" cx="1072" cy="20" r="4.2" fill="#10B981"/>
+    <text x="1084" y="24" fill="#6EE7B7" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">CONNECTED</text>
+
+    <g class="active-row">
+      <rect x="20" y="54" width="1160" height="30" rx="6" fill="url(#rowGlow)"/>
+      <rect x="20" y="58" width="3" height="22" rx="1.5" fill="#00F0FF"/>
+    </g>
+
+    <rect class="shim" x="0" y="40" width="240" height="208" fill="url(#shimG)"/>
+    <rect class="scan" x="0" y="0" width="1200" height="1.5" fill="#00F0FF"/>
+
+    <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="14">
+      <text x="36" y="75"><tspan fill="#00F0FF" font-weight="700">$</tspan> <tspan fill="#E2E8F0">whoami</tspan> <tspan fill="#475569">→</tspan> <tspan fill="#67E8F9" font-weight="700">Rajvardhan Singh</tspan> <tspan fill="#94A3B8">// B.Tech CSE @ IKGPTU (2024–28) · Ex-AI/ML Intern @ NIELIT Ropar</tspan></text>
+      <text x="36" y="109"><tspan fill="#00F0FF" font-weight="700">$</tspan> <tspan fill="#E2E8F0">locate</tspan> <tspan fill="#475569">→</tspan> <tspan fill="#C4B5FD" font-weight="700">Jalandhar | Nagina, Uttar Pradesh, India</tspan></text>
+      <text x="36" y="143"><tspan fill="#00F0FF" font-weight="700">$</tspan> <tspan fill="#E2E8F0">stack --core</tspan> <tspan fill="#475569">→</tspan> <tspan fill="#F472B6">["Python", "TypeScript", "React 18", "FastAPI", "OpenCV", "Scikit-Learn", "Docker"]</tspan></text>
+      <text x="36" y="177"><tspan fill="#00F0FF" font-weight="700">$</tspan> <tspan fill="#E2E8F0">shipped --flagships</tspan> <tspan fill="#475569">→</tspan> <tspan fill="#F472B6">ShieldX-AI</tspan> <tspan fill="#64748B">·</tspan> <tspan fill="#67E8F9">VisionAI</tspan> <tspan fill="#64748B">·</tspan> <tspan fill="#6EE7B7">AgriInsight</tspan> <tspan fill="#64748B">·</tspan> <tspan fill="#93C5FD">CityCare</tspan> <tspan fill="#64748B">·</tspan> <tspan fill="#C4B5FD">EchoMusic</tspan></text>
+      <text x="36" y="211"><tspan fill="#00F0FF" font-weight="700">$</tspan> <tspan fill="#E2E8F0">communities</tspan> <tspan fill="#475569">→</tspan> <tspan fill="#93C5FD" font-weight="700">GDG</tspan> <tspan fill="#64748B">(Google Developer Groups)</tspan> <tspan fill="#475569">·</tspan> <tspan fill="#6EE7B7" font-weight="700">GFG</tspan> <tspan fill="#64748B">(GeeksforGeeks)</tspan></text>
+    </g>
+
+    <text x="36" y="236" fill="#00F0FF" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="700">$</text>
+    <rect class="cur" x="52" y="224" width="9" height="14" rx="1.5" fill="#00F0FF"/>
+  </g>
+  <rect x="0.8" y="0.8" width="1198.4" height="246.4" rx="17.5" stroke="url(#tBorder)" stroke-width="1.5"/>
+</svg>
