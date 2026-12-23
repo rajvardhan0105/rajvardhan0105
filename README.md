@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="./assets/header.svg?v=3" alt="Rajvardhan Singh — Hyperdrive Cyber v3" width="100%" />
+  <img src="./assets/header-v3.svg" alt="Rajvardhan Singh — Hyperdrive Cyber v3" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Live%20Portfolio-rajvardhan0105.github.io-050812?style=for-the-badge&logo=githubpages&logoColor=00F0FF&labelColor=0B1328)](https://rajvardhan0105.github.io/My-Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Live%20Portfolio-rajvardhan0105.github.io-050812?style=for-the-badge&logo=googlechrome&logoColor=00F0FF&labelColor=0B1328)](https://rajvardhan0105.github.io/My-Portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-rajvardhan0105-050812?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0B1328)](https://github.com/rajvardhan0105)
 [![Views](https://komarev.com/ghpvc/?username=rajvardhan0105&label=Profile%20Views&color=9333EA&style=for-the-badge)](https://github.com/rajvardhan0105)
 [![GDG](https://img.shields.io/badge/Member-GDG-050812?style=for-the-badge&logo=google&logoColor=4285F4&labelColor=0B1328)](#neural-stack--communities)
@@ -18,13 +18,13 @@
 <br />
 
 <div align="center">
-  <img src="./assets/terminal.svg?v=3" alt="Rajvardhan Singh Interactive Zsh Terminal" width="100%" />
+  <img src="./assets/terminal.svg" alt="Rajvardhan Singh Interactive Zsh Terminal" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/divider.svg?v=3" alt="" width="100%" />
+  <img src="./assets/divider-v3.svg" alt="" width="100%" />
 </div>
 
 <br />
@@ -32,7 +32,7 @@
 ### Live Command Dashboard
 
 <div align="center">
-  <img src="./assets/dashboard.svg?v=3" alt="Rajvardhan Singh Live Command Dashboard" width="100%" />
+  <img src="./assets/dashboard-v3.svg" alt="Rajvardhan Singh Live Command Dashboard" width="100%" />
 </div>
 
 <br />
@@ -40,7 +40,7 @@
 ### Cyber Skyline · Build Journey
 
 <div align="center">
-  <img src="./assets/journey.svg?v=3" alt="Animated Cyber Skyline and GitHub Build Journey" width="100%" />
+  <img src="./assets/journey.svg" alt="Animated Cyber Skyline and GitHub Build Journey" width="100%" />
 </div>
 
 <br />
@@ -48,7 +48,7 @@
 ### Engineering Capability Radar
 
 <div align="center">
-  <img src="./assets/radar.svg?v=3" alt="Engineering Capability Radar and Highlights" width="100%" />
+  <img src="./assets/radar.svg" alt="Engineering Capability Radar and Highlights" width="100%" />
 </div>
 
 <br />
@@ -56,7 +56,7 @@
 ### Neural Stack & Communities
 
 <div align="center">
-  <img src="./assets/stack.svg?v=3" alt="Animated Tech Stack and Communities" width="100%" />
+  <img src="./assets/stack.svg" alt="Animated Tech Stack and Communities" width="100%" />
 </div>
 
 <br />
@@ -87,12 +87,12 @@
 <br />
 
 <div align="center">
-  <img src="./assets/divider.svg?v=3" alt="" width="100%" />
+  <img src="./assets/divider-v3.svg" alt="" width="100%" />
 </div>
 
 <br />
 
-### Live GitHub Telemetry
+### Live GitHub Telemetry & Shipping Velocity
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=rajvardhan0105&show_icons=true&hide_border=false&border_color=1e293b&border_radius=16&bg_color=050812&title_color=00f0ff&icon_color=ec4899&text_color=e2e8f0&ring_color=00f0ff&rank_icon=github" alt="Rajvardhan Singh GitHub Stats" />
@@ -108,7 +108,7 @@
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajvardhan0105&bg_color=050812&color=00f0ff&line=9333ea&point=ec4899&area=true&area_color=00f0ff&hide_border=false&border_color=1e293b&radius=16" alt="Rajvardhan Singh Contribution Activity Graph" width="100%" />
+  <img src="./assets/activity.svg" alt="Shipping Velocity and Build Timeline" width="100%" />
 </div>
 
 <br />
@@ -117,7 +117,7 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Website-050812?style=for-the-badge&logo=githubpages&logoColor=A855F7&labelColor=0B1328)](https://rajvardhan0105.github.io/My-Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Website-050812?style=for-the-badge&logo=googlechrome&logoColor=A855F7&labelColor=0B1328)](https://rajvardhan0105.github.io/My-Portfolio/)
 [![ShieldX-AI](https://img.shields.io/badge/ShieldX--AI-GitHub%20Repo-050812?style=for-the-badge&logo=fastapi&logoColor=EC4899&labelColor=0B1328)](https://github.com/rajvardhan0105/ShieldX-AI)
 [![VisionAI](https://img.shields.io/badge/VisionAI-Live%20Site-050812?style=for-the-badge&logo=python&logoColor=00F0FF&labelColor=0B1328)](https://rajvardhan0105.github.io/VisionAI/)
 [![AgriInsight](https://img.shields.io/badge/AgriInsight-Live%20Explorer-050812?style=for-the-badge&logo=plotly&logoColor=10B981&labelColor=0B1328)](https://rajvardhan0105.github.io/AgriInsight-Analytics/)
@@ -131,5 +131,5 @@
 <br />
 
 <div align="center">
-  <img src="./assets/footer.svg?v=3" alt="Hyperdrive Cyber Plasma Wave Footer" width="100%" />
+  <img src="./assets/footer-v3.svg" alt="Hyperdrive Cyber Plasma Wave Footer" width="100%" />
 </div>
